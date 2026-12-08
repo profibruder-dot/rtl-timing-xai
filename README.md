@@ -128,7 +128,7 @@ The paper's appendix says the simulator calls and training loop were "truncated"
 ## Limitations and open questions
 
 * Everything is synthetic. Slack in Phase I is a simple formula plus Gaussian noise (sd 0.5 ns), and Phase II "ground truth" is the author's own simulator. Nothing here shows the methods work on real RTL or on real STA reports.
-* The Random Forest's MAE (0.50 ns) is close to what the added noise allows, so the 2.5% figure says the model learned the formula, not that it predicts real designs.
+* The Gaussian noise (sd 0.5 ns) alone sets a floor of about 0.40 ns on the MAE, and the Random Forest reaches 0.50 ns. So the 2.5% figure says the model learned the formula, not that it predicts real designs.
 * Phase II numbers depend on a protocol we chose. The original protocol, and which baseline the paper meant, are open questions.
 * The Graph Laplacian, diffusion-based thermal model and variance-preserving quantization are described but not implemented anywhere we could find.
 * No comparison with a real STA tool, and no real-design data, so claims about speed-up and over-guardbanding are untested.
