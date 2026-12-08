@@ -1,0 +1,13 @@
+# Versions below are the ones the results in the README were produced with.
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+scipy>=1.13
+matplotlib>=3.8
+seaborn>=0.13
+networkx>=3.2
+shap>=0.46
+lime>=0.2.0.1
+torch>=2.2
+torch_geometric>=2.5
+pytest>=8.0
